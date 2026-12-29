@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>DeepDimension</title>
+  <defs><linearGradient id="dd-fold" x1="8" y1="18" x2="55" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#8255EE"/><stop offset="1" stop-color="#B486FF"/></linearGradient></defs>
+  <path fill="url(#dd-fold)" d="M7.6 15.8L32 1.7L56.4 15.8L47.3 21.05L32 12.2L25.8 15.8L41.1 24.65L32 29.9Z"/>
+  <path transform="rotate(120 32 32)" fill="#6247DF" d="M7.6 15.8L32 1.7L56.4 15.8L47.3 21.05L32 12.2L25.8 15.8L41.1 24.65L32 29.9Z"/>
+  <path transform="rotate(240 32 32)" fill="#9274FF" d="M7.6 15.8L32 1.7L56.4 15.8L47.3 21.05L32 12.2L25.8 15.8L41.1 24.65L32 29.9Z"/>
+</svg>

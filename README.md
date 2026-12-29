@@ -1,5 +1,9 @@
 <p align="center">
-  <h1 align="center">🧠 DeepDimension</h1>
+  <img src="./.github/assets/logo.svg" width="80" height="80" alt="DeepDimension logo">
+</p>
+
+<h1 align="center">DeepDimension</h1>
+
   <p align="center">
     <strong>企业级 RAG 检索增强生成知识库系统</strong>
   </p>
@@ -12,7 +16,6 @@
     <img src="https://img.shields.io/badge/Vue-3.x-brightgreen?logo=vuedotjs" alt="Vue 3">
     <img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT License">
   </p>
-</p>
 
 ---
 
